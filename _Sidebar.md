@@ -1,4 +1,4 @@
-* [R_STAT](https://github.com/dd-km/R-STAT/wiki)
+* [Home](https://github.com/dd-km/R-STAT/wiki)
 * [Choose Data File](https://github.com/dd-km/R-STAT/wiki/2-Choose-Data-File) 
 * [View Data](https://github.com/dd-km/R-STAT/wiki/3-View-Data)
 * [Data Transformation](https://github.com/dd-km/R-STAT/wiki/4-Data-Transformation)
