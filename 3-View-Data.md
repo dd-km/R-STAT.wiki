@@ -1,1 +1,1 @@
-View Data 
+Odabirom opcije **View Data** prikazuje se trenutno aktivna datoteka podataka.
