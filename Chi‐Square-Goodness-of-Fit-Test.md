@@ -10,13 +10,15 @@ UVJETI
 
 ***
 
-Odabirom opcije **Grouping Categorical Data** glavnog izbornika te opocije **Chi-square Goodness of Fit **za odabranu varijablu (**Select Variable**) prikazuje se kartica **Frequency Tables** s rezultatima jednodimenzionalnog grupiranja te rezultati $\chi**2$ - testa (hi kvadrat) za utvrđivanje statističke značajnosti razlika između opaženih i očekivanih frekvencija dobivenih uniformnom raspodjelom.
+Odabirom opcije **Grouping Categorical Data** glavnog izbornika te opocije **Chi-square Goodness of Fit** za odabranu varijablu (**Select Variable**) prikazuje se kartica **Frequency Tables** s rezultatima jednodimenzionalnog grupiranja te rezultati $\chi^2$ - testa (hi kvadrat) za utvrđivanje statističke značajnosti razlika između opaženih i očekivanih frekvencija dobivenih uniformnom raspodjelom.
 
-U kartici Frequency Tables nalazi se tablica koja za svaki modalitet kvalitativne varijable prikazuje:
-Observed Frequency – opažene frekvencije
-Observed Percent – relativne postotne opažene frekvencije
+U kartici **Frequency Tables** nalazi se tablica koja za svaki modalitet kvalitativne varijable prikazuje:
+* Observed Frequency – opažene frekvencije
+* Observed Percent – relativne postotne opažene frekvencije
 
-fo(%)_g=fo_g/n⋅100,         g=1,…,k
+$$fo(%)_g = fo_g/n⋅100$$
+
+g=1,…,k
 
 gdje je
 fo(%)g  relativna frekvencija modalitet g (g=1,…,k) izražena u postotku
