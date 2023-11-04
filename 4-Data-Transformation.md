@@ -1,5 +1,4 @@
 
-***
 CILJ
 
 * Transformirati podatke dobivene mjerenjem u Z-vrijednosti, T-vrijednsti i L- vrijednosti.
