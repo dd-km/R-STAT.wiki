@@ -4,4 +4,4 @@
 * [Data Transformation](https://github.com/dd-km/R-STAT/wiki/Data-Transformation)
 * [Grouping Categorical Data]()
   * [Chi-Square Goodness of Fit Test](https://github.com/dd-km/R-STAT/wiki/Chi-Square-Goodness-of-Fit-Test)
-  * [Chi-Square Test of Independence]()
+  * [Chi-Square Test of Independence](https://github.com/dd-km/R-STAT/wiki/Chi-Square-Test-of-Independence)
