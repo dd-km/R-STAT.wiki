@@ -12,6 +12,6 @@ Nakon učitavanja datoteke podataka odabirom opcije Data Transformation glavnog 
 
 * Z – vrijednosti (kartica Z – value)
 
-$z=(x-x)/s$
+$$z=(x-x)/s$$
 
 
