@@ -4,6 +4,6 @@ Selekcija entiteta za kvantitativne varijable virši se pomoću klizača kojima 
 
 Ispod gumba **Apply changes** nalazi se sekcija **Edit Data** koja omogućava ispravljanje podataka (**Update**) i brisanje svih podataka određenog retka (**Delete**) te dodavanje novog retka (**Add row**).  Klikom na gumb **Excel** ili **CSV** vrši se peuzimanje datoteke u **.xlsx** ili **.csv** formatu.
 
-**VAŽNO!**
+> **VAŽNO!**
 
-Bez obzira jesu li se, ili nisu, vršile bilo kakve promjene na odabranoj datoteci potrebno je kliknuti gumb **Apply changes** kako bi datoteka postala aktivna. 
+> Bez obzira jesu li se, ili nisu, vršile bilo kakve promjene na odabranoj datoteci potrebno je kliknuti gumb **Apply changes** kako bi datoteka postala aktivna. 
