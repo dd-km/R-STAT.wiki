@@ -26,6 +26,18 @@ gdje je
 
 $$\chi^2 = \sum_{i=1}^r  \sum_{j=1}^c \frac{(fo_{ij} - fe_{ij})^2} {fe_{ij}} $$
 
-$$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)$$
+gdje je
+* $\chi^2$ hi kvadrat vrijednost 
+* $fo_{ij}$ opažene frekvencije polja $ij$
+* $fe_{ij}$ očekivane frekvencije polja $ij$
+* $r$ broj redova u kontigencijskoj tablici
+* $c$ broj stupaca u kontigencijskoj tablici.
 
+$df$ – broj stupnjeva slobode ($df=(r-1)  \cdot (c-1)$, gdje je $r$ – broj redova, a $c$ – broj stupaca)
+
+$p$ – pogreška s kojom tvrdimo da je razlika između opaženih i očekivanih frekvecija statistički značajna.
+
+U karticama S**tacket Bar Chart (f)** i **Stacket Bar Chart (%) **nalaze se grafikoni koji mogu biti vertikalne (**vertical**) i horizontalne (**horizontal**) orijentacije (**Orientation**).
+**Bar Stacket Chart (f)** – grafikon s razdjeljenim stupacima prikazuje frekvencije dviju kvalitativnih varijabli, gdje se prva varijabla prikazuje na osi x, a druga varijabla razdjeljuje se prema modalitetima prve varijable.  
+**Bar Stacket Chart (%)** – grafikon s razdjeljenim stupacima prikazuje relativne frekvencije dviju kvalitativnih varijabli, gdje se prva varijabla prikazuje na osi x, a druga varijabla razdjeljuje se prema modalitetima prve varijable. 
 
