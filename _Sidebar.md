@@ -3,4 +3,4 @@
 * [View Data](https://github.com/dd-km/R-STAT/wiki/3-View-Data)
 * [Data Transformation](https://github.com/dd-km/R-STAT/wiki/4-Data-Transformation)
 * [Grouping Categorical Data]()
-  * [Chi-Square Goodness of Fit Test]()
+  * [Chi-Square Goodness of Fit Test](https://github.com/dd-km/R-STAT/wiki/5-Chi%E2%80%90Square-Goodness-of-Fit-Test)
