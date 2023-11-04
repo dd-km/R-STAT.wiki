@@ -1,1 +1,5 @@
-R-STAT is a web application for statistical-graphic data analysis. R-STAT was developed using the R free software environment for statistical computing and graphics and the R packages Shiny and bs4Dash for creating interactive web applications. It is hosted on shinyapps.io, a self-service web-hosting platform for Shiny applications managed by RStudio.
+**R-STAT** je web aplikacije za statističko-grafičku analizu podataka koja se besplatno može koristiti na sljedećoj web adresi: https://dd-qm.shinyapps.io/RSTAT/
+
+**R-STAT **je kreiran korištenjem besplatnog programskog okruženja za statističko-grafičku analizu **R**, paketa **Shiny **i **bs4Dash **za krerianje interaktivnih web aplikacija. Postavljena na samouslužnom web-hosting servisu **shinyapps.io** za Shiny aplikacije koju održava **RStudio**. 
+
+
