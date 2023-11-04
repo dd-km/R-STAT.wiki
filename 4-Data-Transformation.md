@@ -8,7 +8,7 @@ UVJETI
 
 * Podaci su dobiveni na intervalnoj ili omjernoj mjernoj ljestvici. 
 
-Nakon učitavanja datoteke podataka odabirom opcije Data Transformation glavnog izbornika za odabrane normalno skalirane (Normally Scaled) ili obrnuto skalirane varijable (Inversely Scaled) prikazuju se tablice s podacima (slika 4) transformiranih u:
+Nakon učitavanja datoteke podataka odabirom opcije **Data Transformation** glavnog izbornika za odabrane normalno skalirane (**Normally Scaled**) ili obrnuto skalirane varijable (**Inversely Scaled**) prikazuju se tablice s podacima transformiranih u:
 
 * Z – vrijednosti (kartica Z – value)
 
