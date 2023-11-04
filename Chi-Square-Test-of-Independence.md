@@ -37,7 +37,7 @@ $df$ – broj stupnjeva slobode ($df=(r-1)  \cdot (c-1)$, gdje je $r$ – broj r
 
 $p$ – pogreška s kojom tvrdimo da je razlika između opaženih i očekivanih frekvecija statistički značajna.
 
-U karticama S**tacket Bar Chart (f)** i **Stacket Bar Chart (%) **nalaze se grafikoni koji mogu biti vertikalne (**vertical**) i horizontalne (**horizontal**) orijentacije (**Orientation**).
+U karticama S**tacket Bar Chart (f)** i **Stacket Bar Chart (%)** nalaze se grafikoni koji mogu biti vertikalne (**vertical**) i horizontalne (**horizontal**) orijentacije (**Orientation**).
 
 **Bar Stacket Chart (f)** – grafikon s razdjeljenim stupacima prikazuje frekvencije dviju kvalitativnih varijabli, gdje se prva varijabla prikazuje na osi x, a druga varijabla razdjeljuje se prema modalitetima prve varijable. 
 
