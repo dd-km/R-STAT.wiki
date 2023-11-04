@@ -18,7 +18,7 @@ Nakon učitavanja datoteke podataka odabirom opcije **Data Transformation** glav
 
 Z – vrijednosti (kartica Z – value)
 
-$$z=\frac{(x_i-\bar{x})}{s}$$
+$$z = \frac{(x_i-\bar{x})}{s}$$
 
 gdje je
 * $z_i$ standardizirani rezultat entiteta _i_
@@ -28,12 +28,19 @@ gdje je
 
 T – vrijednosti (kartica T – value)
 
-$$T_i=50+10 \cdot z_i$$
+$$T_i = 50 + 10 \cdot z_i$$
+
 gdje je
 * $T_i$ transformirani rezultat entiteta _i_ na skali čija je aritmetička sredina 50, a standardna devijacija 10
 * $z_i$ standardizirani rezultat entiteta _i_  
 
+L – vrijednosti (kartica L – value) 
 
+$$L_i = 3 + 0,83 \cdot z_i$$
+
+gdje je
+* $L_i$ transformirani rezultat entiteta _i_ na skali čija je aritmetička sredina 3, a standardna devijacija 0,83 (skala školskih ocjena)
+* $z_i$ standardizirani rezultat entiteta _i_.
 
 
 
