@@ -12,6 +12,6 @@ Nakon učitavanja datoteke podataka odabirom opcije Data Transformation glavnog 
 
 * Z – vrijednosti (kartica Z – value)
 
-  $\sqrt{3x-1}+(1+x)^2$
+$z=(x-x)/s$
 
 
