@@ -2,11 +2,15 @@ CILJ
 * Jednodimenzionalno grupiranje kvalitativnih varijabli.
 * Utvrditi je li razlika između opaženih i očekivanih frekvencija dobivenih uniformnom raspodjelom statistički značajna.
 
+***
+
 UVJETI
 * Podaci su dobiveni na nominalnoj ili ordinalnoj mjernoj ljestvici s dva ili više modaliteta.
 * Podaci su dobiveni na slučajno odabranim i relativno velikim uzorcima entiteta (n>30).
 
-Odabirom opcije Grouping Categorical Data glavnog izbornika te opocije Chi-square Goodness of Fit za odabranu varijablu (Select Variable) prikazuje se kartica Frequency Tables s rezultatima jednodimenzionalnog grupiranja te rezultati 2 - testa (hi kvadrat) za utvrđivanje statističke značajnosti razlika između opaženih i očekivanih frekvencija dobivenih uniformnom raspodjelom.
+***
+
+Odabirom opcije **Grouping Categorical Data** glavnog izbornika te opocije **Chi-square Goodness of Fit **za odabranu varijablu (**Select Variable**) prikazuje se kartica **Frequency Tables** s rezultatima jednodimenzionalnog grupiranja te rezultati $\chi**2$ - testa (hi kvadrat) za utvrđivanje statističke značajnosti razlika između opaženih i očekivanih frekvencija dobivenih uniformnom raspodjelom.
 
 U kartici Frequency Tables nalazi se tablica koja za svaki modalitet kvalitativne varijable prikazuje:
 Observed Frequency – opažene frekvencije
