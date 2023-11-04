@@ -1,8 +1,8 @@
-R-STAT je web aplikacije za statističko-grafičku analizu podataka koja se besplatno može koristiti na sljedećoj web adresi: https://dd-qm.shinyapps.io/RSTAT/
-R-STAT je kreiran korištenjem integriranog razvojnog okruženja RStudio (engl. Integrated Development Environment, IDE) za programski jezik R koje se može preuzeti na web-stranici:
-https://www.rstudio.com/products/rstudio/download/#download
-Za rad u RStudiju potrebno je prethodno instalirati R.
-R je programski jezik i softversko okruženje za statističko-grafičku analizu podataka koje se može besplatno koristiti i distribuirati te pripada grupi softverskih alata otvorenog kôda (engl. open-source). 
+R-STAT je web aplikacije za statističko-grafičku analizu podataka koja se besplatno može koristiti na sljedećoj web adresi: https://dd-qm.shinyapps.io/RSTAT/.
+
+R-STAT je kreiran korištenjem integriranog razvojnog okruženja RStudio (engl. Integrated Development Environment, IDE) za programski jezik R koje se može preuzeti na web-stranici: https://www.rstudio.com/products/rstudio/download/#download.
+
+Za rad u RStudiju potrebno je prethodno instalirati R. R je programski jezik i softversko okruženje za statističko-grafičku analizu podataka koje se može besplatno koristiti i distribuirati te pripada grupi softverskih alata otvorenog kôda (engl. open-source). 
 R sadrži veliki broj statističkih i grafičkih alata kao što su osnovne statističke metode, multivarijatne metode te specijalizirane pakete za genetiku, psihologiju, ekonometriju,  itd. 
 Danas se R koristi u gotovo svim granama znanosti i industrije. Više o sustavu R može se pronaći na poveznici https://www.r-project.org/.  
 Za instalaciju R-a potrebno je na web-stranici http://cran.r-project.org/bin/ odabrati odgovarajuću verziju (Windows, Mac, Linux) te je instalirati na osobno računalo.
