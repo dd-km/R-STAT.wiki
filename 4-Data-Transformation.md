@@ -10,7 +10,9 @@ UVJETI
 
 Nakon učitavanja datoteke podataka odabirom opcije **Data Transformation** glavnog izbornika za odabrane normalno skalirane (**Normally Scaled**) ili obrnuto skalirane varijable (**Inversely Scaled**) prikazuju se tablice s podacima transformiranih u:
 
-* Z – vrijednosti (kartica Z – value)
+***
+
+- Z – vrijednosti (kartica Z – value)
 
 $$z=\frac{(x_i-\bar{x})}{s}$$
 
@@ -19,6 +21,10 @@ gdje je
 * $x_i$ originalna vrijednost ispitanika _i_
 * $\bar{x}$ aritmetička sredina 
 * s standardna devijacija. 
+
+
+
+
 
 
 
