@@ -28,7 +28,7 @@ gdje je
 
 T – vrijednosti (kartica T – value)
 
-$T_i=50+10∙z_i$
+$$T_i=50+10\cdotz_i$$
 
 gdje je
 * $T_i$ transformirani rezultat entiteta _i_ na skali čija je aritmetička sredina 50, a standardna devijacija 10
