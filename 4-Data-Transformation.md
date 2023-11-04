@@ -15,8 +15,8 @@ Nakon učitavanja datoteke podataka odabirom opcije **Data Transformation** glav
 $$z=\frac{(x_i-\bar{x})}{s}$$
 
 gdje je
-* z_i standardizirani rezultat entiteta i  
-* x_i originalna vrijednost ispitanika i 
+* z_i standardizirani rezultat entiteta _i_
+* x_i originalna vrijednost ispitanika _i_
 * \bar{x} aritmetička sredina 
 * s standardna devijacija. 
 
