@@ -41,6 +41,11 @@ gdje je
 * $L_i$ transformirani rezultat entiteta _i_ na skali čija je aritmetička sredina 3, a standardna devijacija 0,83 (skala školskih ocjena)
 * $z_i$ standardizirani rezultat entiteta _i_.
 
+Kondenzirani rezultatati svakog ispitanika u odabranim varijablama izračunati su aritmetičkom sredinom (MEAN_Z, MEAN_T, MEAN_L).
+Pored toga, za određenog entiteta (**Select Entity**) prikazuju se grafikoni profila (kartice **Z-profile**, **T-profile** i **L-profile**) u odabranim varijablama.
+
+
+
 
 
 
