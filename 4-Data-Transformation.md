@@ -46,7 +46,4 @@ Kondenzirani rezultatati svakog ispitanika u odabranim varijablama izračunati s
 Pored toga, za određenog entiteta (**Select Entity**) prikazuju se grafikoni profila (kartice **Z-profile**, **T-profile** i **L-profile**) u odabranim varijablama.
 
 
-![xss](https://d138zd1ktt9iqe.cloudfront.net/media/seo_landing_files/how-to-draw-bar-chart-example-1627292271.png)
-
-
 
