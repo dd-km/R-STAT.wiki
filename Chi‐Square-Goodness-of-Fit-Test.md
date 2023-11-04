@@ -16,7 +16,9 @@ U kartici **Frequency Tables** nalazi se tablica koja za svaki modalitet kvalita
 * Observed Frequency – opažene frekvencije
 * Observed Percent – relativne postotne opažene frekvencije
 
-$$fo(%)_g = fo_g/n⋅100$$
+$$fo(%)_g = fo_g /n \cdot 100$$
+
+$$T_i = 50 + 10 \cdot z_i$$
 
 g=1,…,k
 
