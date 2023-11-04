@@ -1,1 +1,1 @@
-Welcome to the R-STAT wiki!
+Home
