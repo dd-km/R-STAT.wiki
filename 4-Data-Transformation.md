@@ -12,6 +12,6 @@ Nakon učitavanja datoteke podataka odabirom opcije Data Transformation glavnog 
 
 * Z – vrijednosti (kartica Z – value)
 
-$$z=\frac{(x_i-\bar{x}})/{s}$$
+$$z=\frac{(x_i-\bar{x}}){s}$$
 
 
