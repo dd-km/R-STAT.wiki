@@ -13,46 +13,54 @@ UVJETI
 Odabirom opcije **Grouping Categorical Data** glavnog izbornika te opocije **Chi-square Goodness of Fit** za odabranu varijablu (**Select Variable**) prikazuje se kartica **Frequency Tables** s rezultatima jednodimenzionalnog grupiranja te rezultati $\chi^2$ - testa (hi kvadrat) za utvrđivanje statističke značajnosti razlika između opaženih i očekivanih frekvencija dobivenih uniformnom raspodjelom.
 
 U kartici **Frequency Tables** nalazi se tablica koja za svaki modalitet kvalitativne varijable prikazuje:
-* Observed Frequency – opažene frekvencije
-* Observed Percent – relativne postotne opažene frekvencije
 
-$$fo_g =  \frac{fo_g} {n} \cdot 100 $$,  g=1,…,k
+**Observed Frequency** – opažene frekvencije
 
-gdje je
-fo(%)g  relativna frekvencija modalitet g (g=1,…,k) izražena u postotku
-fog  opažena frekvencija modaliteta g
-n  ukupan broj entiteta
-k  broj modalitet.
+**Observed Percent** – relativne postotne opažene frekvencije
 
-Expected Frequency – očekivane frekvencije prema uniformnoj raspodjeli
-
-fe_g=n/k,g=1,…,k
+$$fo_g =  \frac{fo_g} {n} \cdot 100$$ 
 
 gdje je
-feg  očekivana frekvencija modaliteta g
-n  ukupan broj entiteta
-k  broj modaliteta.
+* $fo_g$ relativna frekvencija modalitet $g$ ($g = 1,…,k$) izražena u %
+* $fo_g$  opažena frekvencija modaliteta $g$
+* $n$ ukupan broj entiteta
+* $k$ broj modalitet.
 
-Expected Percent – relativne očekivane frekvencije prema uniformnoj raspodjeli izražene u postotku
-fe(%)_g=fe_g/n⋅100,         g=1,…,k
+**Expected Frequency** – očekivane frekvencije prema uniformnoj raspodjeli
+
+$$fe_g = \frac{n}{k}$$
 
 gdje je
-feg  očekivana frekvencija modaliteta g (g=1,…,k) izražena u postotku
-n  ukupan broj entiteta
-k  broj modaliteta.
+* $fe_g$ očekivana frekvencija modaliteta $g$
+* $n$ ukupan broj entiteta
+* $k$ broj modaliteta.
 
-te rezultati  2 – testa sukladnosti (eng. Chi-square Goodness of Fit):
+**Expected Percent** – relativne očekivane frekvencije prema uniformnoj raspodjeli izražene u postotku
 
-Chi-squere – 2 (hi kvadrat) vrijednost 
-χ^2=∑(f_0-f_e )^2/f_o 
+$$fe_g = \frac{fe_g}{n} \cdot 100$$
+
 gdje je
-  hi kvadrat vrijednost 
-fo opažene frekvencije
-fe  očekivane frekvencije.
-df – broj stupnjeva slobode (df=k-1, gdje je k – broj kategorija, odnosno oblika mjerenog obilježja).
-p – pogreška s kojom tvrdimo da je razlika između opaženih i očekivanih frekvecija statistički značajna.
-U karticama Bar Chart i Pie Chart nalaze se grafikoni koji mogu biti vertikalne i horizontalne orijentacije.
-Bar Chart je grafikon stupaca u kojem se na osi x nalaze se oblici obilježja (modaliteti), a na osi y frekvencije (vertical) ili obrnuto (horizontal). 
+* $fe_g$ očekivana frekvencija modaliteta $g$ ($g = 1,…,k$) izražena u postotku
+* $n$ ukupan broj entiteta
+* $k$ broj modaliteta.
 
-Pie Chart je strukturni krug koji prikazuje udjele svakog modaliteta u ukupnoj frekvenciji.
+te rezultati $\chi^2$ – testa sukladnosti (eng. Chi-square Goodness of Fit):
+
+**Chi-squere – $\chi^2$** (hi kvadrat) vrijednost 
+
+$$\chi^2 = \frac {\sum(f_0 - f_e)^2} {f_o}$$ 
+
+* gdje je
+* $\chi^2$ hi kvadrat vrijednost 
+* $fo$ opažene frekvencije
+* $fe$  očekivane frekvencije.
+
+$df$ – broj stupnjeva slobode ($df = k - 1$, gdje je $k$ – broj kategorija, odnosno oblika mjerenog obilježja).
+$p$ – pogreška s kojom tvrdimo da je razlika između opaženih i očekivanih frekvecija statistički značajna.
+
+U karticama **Bar Chart** i **Pie Chart** nalaze se grafikoni koji mogu biti vertikalne i horizontalne orijentacije.
+
+**Bar Chart** je grafikon stupaca u kojem se na osi $x$ nalaze se oblici obilježja (modaliteti), a na osi $y$ frekvencije (**vertical**) ili obrnuto (**horizontal**). 
+
+**Pie Chart** je strukturni krug koji prikazuje udjele svakog modaliteta u ukupnoj frekvenciji.
 
