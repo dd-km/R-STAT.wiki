@@ -24,5 +24,8 @@ gdje je
 
 * Chi-squere – $\chi^2$(hi kvadrat) vrijednost testa neovisnosti računa se prema formuli
 
-$\chi^2$ = 
+$$\chi^2 = \sum_{i=1}^r  \sum_{j=1}^c \frac{(fo_{ij} - fe_{ij})^2} {fe_{ij}} $$
+
+$$\left( \sum_{k=1}^n a_k b_k \right)^2 \leq \left( \sum_{k=1}^n a_k^2 \right) \left( \sum_{k=1}^n b_k^2 \right)$$
+
 
