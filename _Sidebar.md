@@ -16,6 +16,17 @@
   * [Dependent Samples T-Test]()
   * [One Way ANOVA]()
   * [Repeated Measures ANOVA]()
+* [Multivariate Methods]()
+  * [Regression Analysis]()
+  * [Factor Analysis]()
+  * [Canonical Analysis]()
+  * [Discriminant Analysis]()
+* [Reliability Analysis]()
+* [Probability Calculator]()
+  * [Normal Distribution]()
+  * [T – Distribution]()
+  * [F – Distribution]()
+  * [Chi Squere – Distribution]()
 
 
- 
+
