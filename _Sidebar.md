@@ -5,3 +5,10 @@
 * [Grouping Categorical Data]()
   * [Chi-Square Goodness of Fit Test](https://github.com/dd-km/R-STAT/wiki/Chi-Square-Goodness-of-Fit-Test)
   * [Chi-Square Test of Independence](https://github.com/dd-km/R-STAT/wiki/Chi-Square-Test-of-Independence)
+*  [Grouping Continuous Data]()
+* [Basics Statistics]()
+ * [Descirptive Parameters]()
+ * [Testing for Normality]()
+ * [CI for Population Mean]()
+ * [Correlations Analysis]()
+ 
