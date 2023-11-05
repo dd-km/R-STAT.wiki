@@ -7,7 +7,7 @@
   * [Chi-Square Test of Independence](https://github.com/dd-km/R-STAT/wiki/Chi-Square-Test-of-Independence)
 * [Grouping Continuous Data](https://github.com/dd-km/R-STAT/wiki/Grouping-Continuous-Data)
 * [Basics Statistics]()
-  * [Descirptive Parameters]()
+  * [Descirptive Parameters](https://github.com/dd-km/R-STAT/wiki/Descirptive-Parameters)
   * [Testing for Normality]()
   * [CI for Population Mean]()
   * [Correlations Analysis]()
