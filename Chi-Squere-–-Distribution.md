@@ -1,0 +1,1 @@
+Chi Squere – Distribution
