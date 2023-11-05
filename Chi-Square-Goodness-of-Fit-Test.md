@@ -56,6 +56,7 @@ $$\chi^2 = \frac {\sum(f_0 - f_e)^2} {f_o}$$
 * $fe$  očekivane frekvencije.
 
 $df$ – broj stupnjeva slobode ($df = k - 1$, gdje je $k$ – broj kategorija, odnosno oblika mjerenog obilježja).
+
 $p$ – pogreška s kojom tvrdimo da je razlika između opaženih i očekivanih frekvecija statistički značajna.
 
 U karticama **Bar Chart** i **Pie Chart** nalaze se grafikoni koji mogu biti vertikalne i horizontalne orijentacije.
