@@ -11,4 +11,11 @@
   * [Testing for Normality]()
   * [CI for Population Mean]()
   * [Correlations Analysis]()
+* [Univariate Methods]()
+  * [Independent Samples T-Test]()
+  * [Dependent Samples T-Test]()
+  * [One Way ANOVA]()
+  * [Repeated Measures ANOVA]()
+
+
  
