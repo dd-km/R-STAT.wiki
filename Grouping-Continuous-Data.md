@@ -5,15 +5,16 @@ UVJETI
 * Podaci su dobiveni na intervalnoj ili omjernoj mjernoj ljestvici.
 * Podaci su dobiveni na slučajno odabranim i relativno velikim uzorcima entiteta (n>30).
 ***
+
 Za korištenje opcije **Grouping Continuous Data** datoteka s podacima mora imati najmanje jednu kvantitativnu varijablu.
 
-Odabirom opcije** Grouping Continuous Data** glavnog izbornika prikazuje se tablica u kartici **Frequency Distribution** u kojoj se nalaze:
+Odabirom opcije **Grouping Continuous Data** glavnog izbornika prikazuje se tablica u kartici **Frequency Distribution** u kojoj se nalaze:
 
-**Bins**– donja i gornja granica razreda pri čemu vrijednosti jednake donjoj granici ne pripadaju tom razredu, već prethodnom
+**Bins** – donja i gornja granica razreda pri čemu vrijednosti jednake donjoj granici ne pripadaju tom razredu, već prethodnom
 
-**Frequency**– apsolutne frekvencije
+**Frequency** – apsolutne frekvencije
 
-**Percent**– relativne postotne frekvencije 
+**Percent** – relativne postotne frekvencije 
 
 $$f_g = \frac {f_g} {n} \cdot 100$$
 
@@ -39,9 +40,9 @@ Klizačem (**Number of Bins**) se određuje broj razreda.
 
 U karici **Histogram** nalazi se histogram apsolutnih frekvencija, a u kartici **Frequency Polygons** poligon relativnih postotnih kumulativnih frekvencija.
 
-Histogram frekvencija je površinski grafički prikaz distribucije frekvencija. Crta se tako da osnovicu pravokutnika određuje interval razreda, a visinu frekvencija pojedinog razreda. 
+**Histogram frekvencija** je površinski grafički prikaz distribucije frekvencija. Crta se tako da osnovicu pravokutnika određuje interval razreda, a visinu frekvencija pojedinog razreda. 
 
-Poligon frekvencija je linijski grafički prikaz koji nastaje spajanjem točaka čije su koordinate određene gornjom granicom razreda i frekvencijom tog razreda.
+**Poligon frekvencija** je linijski grafički prikaz koji nastaje spajanjem točaka čije su koordinate određene gornjom granicom razreda i frekvencijom tog razreda.
 
 
 
