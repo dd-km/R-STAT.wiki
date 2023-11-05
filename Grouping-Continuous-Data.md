@@ -9,11 +9,11 @@ Za korištenje opcije **Grouping Continuous Data** datoteka s podacima mora imat
 
 Odabirom opcije** Grouping Continuous Data** glavnog izbornika prikazuje se tablica u kartici **Frequency Distribution** u kojoj se nalaze:
 
-**Bins **– donja i gornja granica razreda pri čemu vrijednosti jednake donjoj granici ne pripadaju tom razredu, već prethodnom
+**Bins**– donja i gornja granica razreda pri čemu vrijednosti jednake donjoj granici ne pripadaju tom razredu, već prethodnom
 
-**Frequency **– apsolutne frekvencije
+**Frequency**– apsolutne frekvencije
 
-**Percent **– relativne postotne frekvencije 
+**Percent**– relativne postotne frekvencije 
 
 $$f_g = \frac {f_g} {n} \cdot 100$$
 
@@ -37,7 +37,7 @@ gdje je:
 
 Klizačem (**Number of Bins**) se određuje broj razreda. 
 
-U karici **Histogram **nalazi se histogram apsolutnih frekvencija, a u kartici **Frequency Polygons** poligon relativnih postotnih kumulativnih frekvencija.
+U karici **Histogram** nalazi se histogram apsolutnih frekvencija, a u kartici **Frequency Polygons** poligon relativnih postotnih kumulativnih frekvencija.
 
 Histogram frekvencija je površinski grafički prikaz distribucije frekvencija. Crta se tako da osnovicu pravokutnika određuje interval razreda, a visinu frekvencija pojedinog razreda. 
 
