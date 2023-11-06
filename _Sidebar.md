@@ -19,7 +19,7 @@
 * [Multivariate Methods]()
   * [Regression Analysis](https://github.com/dd-km/R-STAT/wiki/Regression-Analysis)
   * [Factor Analysis](https://github.com/dd-km/R-STAT/wiki/Factor-Analysis)
-  * [Canonical Analysis]()
+  * [Canonical Analysis](https://github.com/dd-km/R-STAT/wiki/Canonical-Analysis)
   * [Discriminant Analysis](https://github.com/dd-km/R-STAT/wiki/Discriminant-Analysis)
 * [Reliability Analysis]()
 * [Probability Calculator]()
