@@ -1,1 +1,1 @@
-F – Distribution
+Odabir opcije **Probability Calculator** glavnog izbornika te opcije **F--Distribution** omogućava računanje odgovarajuće F-vrijednosti (**F-value**) za zadanu p-vrijednost (**p-value**) i broj stupnjeva slobode (**df1** i **df2**).
