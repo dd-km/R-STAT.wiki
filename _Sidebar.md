@@ -8,7 +8,7 @@
 * [Grouping Continuous Data](https://github.com/dd-km/R-STAT/wiki/Grouping-Continuous-Data)
 * [Basics Statistics]()
   * [Descirptive Parameters](https://github.com/dd-km/R-STAT/wiki/Descirptive-Parameters)
-  * [Testing for Normality]()
+  * [Testing for Normality](https://github.com/dd-km/R-STAT/wiki/Testing-for-Normality)
   * [CI for Population Mean]()
   * [Correlations Analysis]()
 * [Univariate Methods]()
