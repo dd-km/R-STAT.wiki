@@ -1,1 +1,2 @@
-Chi Squere – Distribution
+Odabir opcije **Probability Calculator** glavnog izbornika te opcije **Chi Squere- Distribution** omogućava računanje odgovarajuće $\chi^2$-vrijednosti (**Chi Square-value**) za zadanu p-vrijednost (**p-value**) i broj stupnjeva slobode (**df**).
+is 
