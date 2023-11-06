@@ -14,7 +14,7 @@
 
 -   Varijable imaju normalnu ili Gaussovu distribuciju.
 
-    ------------------------------------------------------------------------
+------------------------------------------------------------------------
 
 Odabirom opcije **Multivariate Methods** glavnog izbornika te opcije **Factor Analysis** za odabrane varijable (**Select Variables**) prikazuje se rezultati komponentnog modela faktorske analize koju je predložio američki ekonomist i statističar Harold Hotelling.
 
