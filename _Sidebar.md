@@ -12,7 +12,7 @@
   * [CI for Population Mean](https://github.com/dd-km/R-STAT/wiki/CI-for-Population-Mean)
   * [Correlations Analysis](https://github.com/dd-km/R-STAT/wiki/Correlations-Analysis)
 * [Univariate Methods]()
-  * [Independent Samples T-Test]()
+  * [Independent Samples T-Test](https://github.com/dd-km/R-STAT/wiki/Independent-Samples-T%E2%80%90Test)
   * [Dependent Samples T-Test]()
   * [One Way ANOVA]()
   * [Repeated Measures ANOVA]()
