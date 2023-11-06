@@ -24,7 +24,7 @@
 * [Reliability Analysis](https://github.com/dd-km/R-STAT/wiki/Reliability-Analysis)
 * [Probability Calculator]()
   * [Normal Distribution](https://github.com/dd-km/R-STAT/wiki/Normal-Distribution)
-  * [T – Distribution]()
+  * [T – Distribution](https://github.com/dd-km/R-STAT/wiki/T-%E2%80%93-Distribution)
   * [F – Distribution]()
   * [Chi Squere – Distribution]()
 
