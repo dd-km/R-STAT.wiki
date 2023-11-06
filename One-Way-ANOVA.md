@@ -1,3 +1,5 @@
+***
+
 **Cilj**
 
 -   Uz pogrešku *p* utvrditi razlikuju li se statistički značajno aritmetičke sredine dviju ili više grupa entiteta u jednoj kvantitativnoj varijabli.
@@ -15,6 +17,8 @@
 -   Podaci u zavisnoj varijabli dviju grupa entiteta imaju homogene varijance (ukoliko ova pretpostavka nije ispunjena, onda se računa korigirana **Welchova F-vrijednost**).
 
 -   Podaci u zavisnoj varijabli ne bi trebali imati značajne *outliere*, odnosno ekstremno visoke ili niske rezultate.
+
+***
 
 Odabirom opcije **Univariate Methods** glavnog izbornika te opcije **One Way ANOVA** za odabrane varijable (**Select Dependent Variables** i **Select Grouping Variable**) prikazuju se rezultati jednofaktorske analize varijance.
 
