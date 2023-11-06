@@ -1,1 +1,1 @@
-T – Distribution
+Odabir opcije **Probability Calculator** glavnog izbornika te opcije **T--Distribution** omogućava računanje odgovarajuće t-vrijednosti (**Two tailed t-value**  i **Upper tailed t-value**) za zadanu p-vrijednost (**p-value**) i broj stupnjeva slobode (**df**).
