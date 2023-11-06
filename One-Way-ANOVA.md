@@ -1,5 +1,3 @@
-***
-
 **Cilj**
 
 -   Uz pogrešku *p* utvrditi razlikuju li se statistički značajno aritmetičke sredine dviju ili više grupa entiteta u jednoj kvantitativnoj varijabli.
