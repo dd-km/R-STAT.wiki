@@ -18,7 +18,7 @@
   * [Repeated Measures ANOVA]()
 * [Multivariate Methods]()
   * [Regression Analysis](https://github.com/dd-km/R-STAT/wiki/Regression-Analysis)
-  * [Factor Analysis]()
+  * [Factor Analysis](https://github.com/dd-km/R-STAT/wiki/Factor-Analysis)
   * [Canonical Analysis]()
   * [Discriminant Analysis]()
 * [Reliability Analysis]()
