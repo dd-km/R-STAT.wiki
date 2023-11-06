@@ -1,1 +1,1 @@
-Normal Distribution
+Odabir opcije **Probability Calculator** glavnog izbornika te opcije **Normal Distribution**  omogućava računanje postotka boljih (**Better than x**) i lošijih (**Worse than x**) entiteta od određenog rezultata (**X value**) u populaciji entiteta čije obilježje (varijabla) ima normalnu ili Gaussovu distribuciju s određenom aritmetičkom sredinom (**Mean**) i standardnom devijacijom (**Standard Deviation**).
