@@ -9,7 +9,7 @@
 * [Basics Statistics]()
   * [Descirptive Parameters](https://github.com/dd-km/R-STAT/wiki/Descirptive-Parameters)
   * [Testing for Normality](https://github.com/dd-km/R-STAT/wiki/Testing-for-Normality)
-  * [CI for Population Mean]()
+  * [CI for Population Mean](https://github.com/dd-km/R-STAT/wiki/CI-for-Population-Mean)
   * [Correlations Analysis]()
 * [Univariate Methods]()
   * [Independent Samples T-Test]()
