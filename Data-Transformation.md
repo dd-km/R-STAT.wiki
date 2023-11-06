@@ -1,7 +1,3 @@
-# Data Transformation
-
-------------------------------------------------------------------------
-
 **Cilj**
 
 -   Transformirati podatke dobivene mjerenjem u Z, T i L- vrijednosti.
