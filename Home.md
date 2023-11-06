@@ -1,6 +1,3 @@
-
-# Home
-
 **R-STAT** je web aplikacije za statističko-grafičku analizu podataka koja se besplatno može koristiti na web adresi:
 
 <https://dd-qm.shinyapps.io/RSTAT/>
