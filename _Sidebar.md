@@ -23,7 +23,7 @@
   * [Discriminant Analysis](https://github.com/dd-km/R-STAT/wiki/Discriminant-Analysis)
 * [Reliability Analysis](https://github.com/dd-km/R-STAT/wiki/Reliability-Analysis)
 * [Probability Calculator]()
-  * [Normal Distribution]()
+  * [Normal Distribution](https://github.com/dd-km/R-STAT/wiki/Normal-Distribution)
   * [T – Distribution]()
   * [F – Distribution]()
   * [Chi Squere – Distribution]()
