@@ -26,7 +26,7 @@
   * [Normal Distribution](https://github.com/dd-km/R-STAT/wiki/Normal-Distribution)
   * [T – Distribution](https://github.com/dd-km/R-STAT/wiki/T-%E2%80%93-Distribution)
   * [F – Distribution](https://github.com/dd-km/R-STAT/wiki/F-%E2%80%93-Distribution)
-  * [Chi Squere – Distribution]()
+  * [Chi Squere – Distribution](https://github.com/dd-km/R-STAT/wiki/Chi-Squere-%E2%80%93-Distribution)
 
 
 
