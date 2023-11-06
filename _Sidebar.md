@@ -21,7 +21,7 @@
   * [Factor Analysis](https://github.com/dd-km/R-STAT/wiki/Factor-Analysis)
   * [Canonical Analysis](https://github.com/dd-km/R-STAT/wiki/Canonical-Analysis)
   * [Discriminant Analysis](https://github.com/dd-km/R-STAT/wiki/Discriminant-Analysis)
-* [Reliability Analysis]()
+* [Reliability Analysis](https://github.com/dd-km/R-STAT/wiki/Reliability-Analysis)
 * [Probability Calculator]()
   * [Normal Distribution]()
   * [T – Distribution]()
