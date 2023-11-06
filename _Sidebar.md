@@ -14,7 +14,7 @@
 * [Univariate Methods]()
   * [Independent Samples T-Test](https://github.com/dd-km/R-STAT/wiki/Independent-Samples-T%E2%80%90Test)
   * [Dependent Samples T-Test](https://github.com/dd-km/R-STAT/wiki/Dependent-Samples-T%E2%80%90Test)
-  * [One Way ANOVA]()
+  * [One Way ANOVA](https://github.com/dd-km/R-STAT/wiki/One-Way-ANOVA)
   * [Repeated Measures ANOVA]()
 * [Multivariate Methods]()
   * [Regression Analysis]()
