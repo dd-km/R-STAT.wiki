@@ -16,9 +16,9 @@ Odabirom opcije **Grouping Categorical Data** glavnog izbornika te opcije **Chi-
 
 U kartici **Frequency Tables** nalazi se tablica koja za svaki modalitet kvalitativne varijable prikazuje:
 
-**Observed Frequency** -- opažene frekvencije
+**Observed Frequency** - opažene frekvencije
 
-**Observed Percent** -- relativne postotne opažene frekvencije
+**Observed Percent** - relativne postotne opažene frekvencije
 
 $$fo_g =  \frac{fo_g} {n} \cdot 100$$
 
@@ -32,7 +32,7 @@ gdje je
 
 -   $k$ broj modalitet.
 
-**Expected Frequency** -- očekivane frekvencije prema uniformnoj raspodjeli
+**Expected Frequency** - očekivane frekvencije prema uniformnoj raspodjeli
 
 $$fe_g = \frac{n}{k}$$
 
@@ -58,7 +58,7 @@ gdje je
 
 te rezultati $\chi^2$ -- testa sukladnosti (eng. Chi-square Goodness of Fit):
 
-**Chi-squere --** $\chi^2$ (hi kvadrat) vrijednost
+**Chi-squere -** $\chi^2$ (hi kvadrat) vrijednost
 
 $$\chi^2 = \frac {\sum(f_0 - f_e)^2} {f_o}$$
 
@@ -70,9 +70,9 @@ gdje je
 
 -   $fe$ očekivane frekvencije.
 
-$df$ -- broj stupnjeva slobode ($df = k - 1$, gdje je $k$ -- broj kategorija, odnosno oblika mjerenog obilježja).
+$df$ - broj stupnjeva slobode ($df = k - 1$, gdje je $k$ - broj kategorija, odnosno oblika mjerenog obilježja).
 
-$p$ -- pogreška s kojom tvrdimo da je razlika između opaženih i očekivanih frekvencija statistički značajna.
+$p$ - pogreška s kojom tvrdimo da je razlika između opaženih i očekivanih frekvencija statistički značajna.
 
 U karticama **Bar Chart** i **Pie Chart** nalaze se grafikoni koji mogu biti vertikalne i horizontalne orijentacije.
 
