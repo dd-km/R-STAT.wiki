@@ -28,7 +28,7 @@ gdje je
 
 -   s standardna devijacija.
 
-T - vrijednosti (kartica **T -- value**)
+T - vrijednosti (kartica **T - value**)
 
 $$T_i = 50 + 10 \cdot z_i$$
 
