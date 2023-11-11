@@ -14,7 +14,7 @@
 
 Nakon učitavanja datoteke podataka odabirom opcije **Data Transformation** glavnog izbornika za odabrane normalno skalirane (**Normally Scaled**) ili obrnuto skalirane varijable (**Inversely Scaled**) prikazuju se tablice s podacima transformiranih u:
 
-Z -- vrijednosti (kartica **Z - value**)
+Z - vrijednosti (kartica **Z - value**)
 
 $$z = \frac{(x_i-\bar{x})}{s}$$
 
@@ -28,7 +28,7 @@ gdje je
 
 -   s standardna devijacija.
 
-T -- vrijednosti (kartica **T -- value**)
+T - vrijednosti (kartica **T -- value**)
 
 $$T_i = 50 + 10 \cdot z_i$$
 
@@ -38,7 +38,7 @@ gdje je
 
 -   $z_i$ standardizirani rezultat entiteta *i*
 
-L -- vrijednosti (kartica **L -- value**)
+L - vrijednosti (kartica **L -- value**)
 
 $$L_i = 3 + 0,83 \cdot z_i$$
 
