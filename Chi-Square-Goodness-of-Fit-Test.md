@@ -56,7 +56,7 @@ gdje je
 
 -   $k$ broj modaliteta.
 
-te rezultati $\chi^2$ -- testa sukladnosti (eng. Chi-square Goodness of Fit):
+te rezultati $\chi^2$ - testa sukladnosti (eng. Chi-square Goodness of Fit):
 
 **Chi-squere -** $\chi^2$ (hi kvadrat) vrijednost
 
