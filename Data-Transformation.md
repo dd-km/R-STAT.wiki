@@ -38,7 +38,7 @@ gdje je
 
 -   $z_i$ standardizirani rezultat entiteta *i*
 
-L - vrijednosti (kartica **L -- value**)
+L - vrijednosti (kartica **L - value**)
 
 $$L_i = 3 + 0,83 \cdot z_i$$
 
