@@ -74,8 +74,6 @@ $df$ - broj stupnjeva slobode ($df = k - 1$, gdje je $k$ - broj kategorija, odno
 
 $p$ - pogreška s kojom tvrdimo da je razlika između opaženih i očekivanih frekvencija statistički značajna.
 
-U karticama **Bar Chart** i **Pie Chart** nalaze se grafikoni koji mogu biti vertikalne i horizontalne orijentacije.
+U kartici **Bar Chart** je grafikon stupaca u kojem se na osi $x$ nalaze se oblici obilježja (modaliteti), a na osi $y$ frekvencije (**vertical**) ili obrnuto (**horizontal**).
 
-**Bar Chart** je grafikon stupaca u kojem se na osi $x$ nalaze se oblici obilježja (modaliteti), a na osi $y$ frekvencije (**vertical**) ili obrnuto (**horizontal**).
-
-**Pie Chart** je strukturni krug koji prikazuje udjele svakog modaliteta u ukupnoj frekvenciji.
+U kartici **Pie Chart** je strukturni krug koji prikazuje udjele svakog modaliteta u ukupnoj frekvenciji.
