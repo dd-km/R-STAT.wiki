@@ -44,7 +44,7 @@ gdje je
 
 -   $k$ broj modaliteta.
 
-**Expected Percent** -- relativne očekivane frekvencije prema uniformnoj raspodjeli izražene u postotku
+**Expected Percent** - relativne očekivane frekvencije prema uniformnoj raspodjeli izražene u postotku
 
 $$fe_g = \frac{fe_g}{n} \cdot 100$$
 
