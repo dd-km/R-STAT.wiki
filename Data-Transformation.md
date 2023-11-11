@@ -16,7 +16,7 @@ Nakon učitavanja datoteke podataka odabirom opcije **Data Transformation** glav
 
 Z - vrijednosti (kartica **Z - value**)
 
-$$z = \frac{(x_i-\bar{x})}{s}$$
+$$z_i = \frac{(x_i-\bar{x})}{s}$$
 
 gdje je
 
