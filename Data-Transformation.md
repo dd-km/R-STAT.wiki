@@ -14,7 +14,7 @@
 
 Nakon učitavanja datoteke podataka odabirom opcije **Data Transformation** glavnog izbornika za odabrane normalno skalirane (**Normally Scaled**) ili obrnuto skalirane varijable (**Inversely Scaled**) prikazuju se tablice s podacima transformiranih u:
 
-Z -- vrijednosti (kartica **Z -- value**)
+Z -- vrijednosti (kartica **Z - value**)
 
 $$z = \frac{(x_i-\bar{x})}{s}$$
 
